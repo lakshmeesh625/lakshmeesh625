@@ -1,8 +1,8 @@
-# Hey, I'm [Your Name] 👋
+# Hey, I'm Lakshmeesh  👋
 
-### Full-Stack Developer in Progress | Aspiring Product Engineer
+### Full-Stack Engineer
 
-I’m a graduate passionate about building software, solving engineering problems, and turning ideas into practical products.
+I’m a graduate  building software, solving engineering problems, and  building practical products.
 
 I enjoy working across the stack—from designing intuitive user interfaces to building backend systems, APIs, and database architectures.
 
@@ -63,9 +63,7 @@ A full-stack SaaS application designed to streamline customer support operations
 - Secure API design and tenant-level data isolation.
 - Automated testing and deployment.
 
-**Tech Stack:** TypeScript · Next.js · Node.js · PostgreSQL · Prisma
-
-🔗 [Source Code](YOUR_OPSDESK_REPO_URL) | [Live Application](YOUR_OPSDESK_LIVE_URL)
+**Tech Stack:** TypeScript · Next.js · Node.js · PostgreSQL · Prism
 
 ### 02. More Projects
 
@@ -87,21 +85,15 @@ More projects and technical experiments will be featured here as they become rea
 
 ---
 
-## 📈 My GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=transparent)
-
----
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with developers, learning from experienced engineers, discussing interesting technical problems, and exploring opportunities to build meaningful software.
+I'm always interested  learning from experienced engineers, discussing interesting technical problems, and exploring opportunities to build meaningful software.
 
-- 💼 LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
-- 🐙 GitHub: [Explore my repositories](https://github.com/YOUR_GITHUB_USERNAME)
-- 📧 Email: YOUR_EMAIL
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/lakshmeesh-patel-k/)
+- 🐙 GitHub: [Explore my repositories](https://github.com/lakshmeesh625)
+- 📧 Email: lakshmeesh121@gmail.com
 
 ---
 
